@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Walidator PESEL</title>
+</head>
+<body>
+    <h1>Walidator PESEL</h1>
+    <form method="post">
+        {% csrf_token %}
+        {{ form.as_p }}
+        <button type="submit">Sprawdź</button>
+    </form>
+
+    {% if result is not None %}
+        {% if result %}
+            <p>PESEL jest <strong>poprawny</strong>.</p>
+            <p>Data urodzenia: {{ birth_date }}</p>
+            <p>Płeć: {{ gender }}</p>
+        {% else %}
+            <p>PESEL jest <strong>niepoprawny</strong>.</p>
+        {% endif %}
+    {% endif %}
+</body>
+</html>

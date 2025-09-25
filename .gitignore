@@ -1,0 +1,49 @@
+# ========================
+# Python
+# ========================
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+*.pyd
+
+# Wirtualne środowiska
+env/
+venv/
+ENV/
+.venv/
+.env/
+
+# ========================
+# Django
+# ========================
+*.sqlite3
+db.sqlite3
+*.log
+*.pot
+*.pyc
+*.pyo
+*.pyd
+*.mo
+*.pyc
+*.swp
+media/
+staticfiles/
+*.cover
+htmlcov/
+
+# ========================
+# IDE i system
+# ========================
+.idea/
+.vscode/
+*.sublime-project
+*.sublime-workspace
+.DS_Store
+Thumbs.db
+
+# ========================
+# Migrations
+# ========================
+*/migrations/*.pyc
+*/migrations/__pycache__/
